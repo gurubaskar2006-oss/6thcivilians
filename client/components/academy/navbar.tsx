@@ -65,7 +65,16 @@ export function AcademyNavbar() {
                 ))}
               </div>
 
-              <div className="flex items-center space-x-4 border-l pl-6 border-gray-200">
+              <div className="flex items-center space-x-3 border-l pl-6 border-gray-200">
+                <a
+                  href="https://edwth-lms.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border border-[#FF7A18] text-[#FF7A18] hover:bg-[#FF7A18]/10 px-4 py-2.5 rounded-full font-semibold transition-all inline-flex items-center gap-1.5 text-sm"
+                >
+                  <span>LMS Portal</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
                 <Link
                   href="/academy#contact"
                   className="bg-gradient-to-r from-[#FF7A18] to-[#FFB347] text-white px-5 py-2.5 rounded-full font-semibold hover:shadow-lg hover:shadow-[#FF7A18]/30 transition-all transform hover:-translate-y-0.5 inline-flex items-center gap-1.5 text-sm"
@@ -110,6 +119,16 @@ export function AcademyNavbar() {
                   </Link>
                 ))}
                 <div className="pt-4 border-t border-gray-200 flex flex-col gap-3">
+                  <a
+                    href="https://edwth-lms.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setIsOpen(false)}
+                    className="w-full text-center border border-[#FF7A18] text-[#FF7A18] hover:bg-[#FF7A18]/10 px-4 py-3 rounded-full font-semibold inline-flex items-center justify-center gap-1.5 text-sm transition-colors"
+                  >
+                    <span>LMS Portal</span>
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
                   <Link
                     href="/academy#contact"
                     onClick={() => setIsOpen(false)}

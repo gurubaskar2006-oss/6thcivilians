@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Moon, Sun, UserCircle } from 'lucide-react';
+import { Menu, X, Moon, Sun, UserCircle, ArrowUpRight } from 'lucide-react';
 import { useDarkMode } from '../../hooks/useDarkMode';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
@@ -73,6 +73,16 @@ export default function Navbar() {
                 <span className="font-medium text-sm">Login</span>
               </button>
 
+              <a
+                href="https://edwth-lms.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-brand-orange text-brand-orange hover:bg-brand-orange/10 px-4 py-2 rounded-full font-semibold text-sm transition-all inline-flex items-center gap-1.5"
+              >
+                <span>LMS Portal</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+
               <Link to="/#contact" className="bg-gradient-to-r from-brand-orange to-brand-orangeLight text-white px-5 py-2.5 rounded-full font-semibold hover:shadow-lg hover:shadow-brand-orange/30 transition-all transform hover:-translate-y-0.5 inline-block">
                 Enroll Now
               </Link>
@@ -116,6 +126,16 @@ export default function Navbar() {
                 </Link>
               ))}
               <div className="pt-4 border-t border-gray-200 dark:border-gray-800 flex flex-col gap-3">
+                <a
+                  href="https://edwth-lms.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setIsOpen(false)}
+                  className="flex items-center gap-1.5 justify-center w-full px-3 py-3 text-brand-orange border border-brand-orange hover:bg-brand-orange/10 rounded-md font-semibold transition-colors"
+                >
+                  <span>LMS Portal</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
                 <button className="flex items-center gap-2 justify-center w-full px-3 py-3 text-brand-charcoal dark:text-brand-parchmentLight border border-gray-200 dark:border-gray-700 rounded-md font-medium">
                   <UserCircle className="w-5 h-5" />
                   Student Portal
