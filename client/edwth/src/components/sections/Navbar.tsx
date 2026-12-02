@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Moon, Sun, UserCircle, ArrowUpRight } from 'lucide-react';
+import { Menu, X, Moon, Sun, ArrowUpRight } from 'lucide-react';
 import { useDarkMode } from '../../hooks/useDarkMode';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
@@ -41,21 +41,21 @@ export default function Navbar() {
           <div className="flex-shrink-0 flex items-center gap-3 cursor-pointer">
             <Link to="/" className="flex items-center gap-3">
               <img src="/logo-transparent.png" alt="EdWth Academy Logo" className="h-10 w-auto object-contain" />
-              <span className="font-heading font-bold text-2xl text-gradient hidden sm:block">
+              <span className="font-heading font-bold text-xl lg:text-2xl text-gradient hidden sm:block whitespace-nowrap">
                 EdWth Academy
               </span>
             </Link>
           </div>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center space-x-8">
-            <div className="flex space-x-6">
+          <div className="hidden md:flex items-center space-x-5 lg:space-x-6">
+            <div className="flex items-center space-x-4 lg:space-x-6">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
                   to={link.to}
                   aria-current={isActive(link.to) ? 'page' : undefined}
-                  className={`font-medium cursor-pointer transition-colors relative group ${isActive(link.to) ? 'text-brand-orange dark:text-brand-orangeLight' : 'text-brand-charcoal dark:text-brand-parchmentLight hover:text-brand-orange dark:hover:text-brand-orangeLight'}`}
+                  className={`font-medium text-sm lg:text-base whitespace-nowrap cursor-pointer transition-colors relative group ${isActive(link.to) ? 'text-brand-orange dark:text-brand-orangeLight' : 'text-brand-charcoal dark:text-brand-parchmentLight hover:text-brand-orange dark:hover:text-brand-orangeLight'}`}
                 >
                   {link.name}
                   <span className={`absolute -bottom-1 left-0 h-0.5 bg-brand-orange transition-all duration-300 ${isActive(link.to) ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
@@ -63,27 +63,22 @@ export default function Navbar() {
               ))}
             </div>
 
-            <div className="flex items-center space-x-4 border-l pl-4 border-gray-200 dark:border-gray-700">
-              <button onClick={toggleDarkMode} className="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors" aria-label="Toggle Dark Mode">
+            <div className="flex items-center space-x-3 border-l pl-4 border-gray-200 dark:border-gray-700 shrink-0">
+              <button onClick={toggleDarkMode} className="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors shrink-0" aria-label="Toggle Dark Mode">
                 {isDark ? <Sun className="w-5 h-5 text-brand-parchmentLight" /> : <Moon className="w-5 h-5 text-brand-charcoal" />}
-              </button>
-              
-              <button className="hidden lg:flex items-center gap-2 text-brand-charcoal dark:text-brand-parchmentLight hover:text-brand-orange transition-colors">
-                <UserCircle className="w-5 h-5" />
-                <span className="font-medium text-sm">Login</span>
               </button>
 
               <a
                 href="https://edwth-lms.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border border-brand-orange text-brand-orange hover:bg-brand-orange/10 px-4 py-2 rounded-full font-semibold text-sm transition-all inline-flex items-center gap-1.5"
+                className="border border-brand-orange text-brand-orange hover:bg-brand-orange/10 px-4 py-2 rounded-full font-semibold text-sm whitespace-nowrap transition-all inline-flex items-center gap-1.5"
               >
                 <span>LMS Portal</span>
-                <ArrowUpRight className="w-4 h-4" />
+                <ArrowUpRight className="w-4 h-4 shrink-0" />
               </a>
 
-              <Link to="/#contact" className="bg-gradient-to-r from-brand-orange to-brand-orangeLight text-white px-5 py-2.5 rounded-full font-semibold hover:shadow-lg hover:shadow-brand-orange/30 transition-all transform hover:-translate-y-0.5 inline-block">
+              <Link to="/#contact" className="bg-gradient-to-r from-brand-orange to-brand-orangeLight text-white px-5 py-2.5 rounded-full font-semibold text-sm whitespace-nowrap hover:shadow-lg hover:shadow-brand-orange/30 transition-all transform hover:-translate-y-0.5 inline-flex items-center">
                 Enroll Now
               </Link>
             </div>
@@ -136,10 +131,6 @@ export default function Navbar() {
                   <span>LMS Portal</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </a>
-                <button className="flex items-center gap-2 justify-center w-full px-3 py-3 text-brand-charcoal dark:text-brand-parchmentLight border border-gray-200 dark:border-gray-700 rounded-md font-medium">
-                  <UserCircle className="w-5 h-5" />
-                  Student Portal
-                </button>
                 <Link to="/#contact" onClick={() => setIsOpen(false)} className="w-full text-center bg-gradient-to-r from-brand-orange to-brand-orangeLight text-white px-3 py-3 rounded-md font-semibold shadow-md inline-block">
                   Enroll Now
                 </Link>

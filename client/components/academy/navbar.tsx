@@ -51,13 +51,13 @@ export function AcademyNavbar() {
             </div>
 
             {/* Desktop Navigation Links */}
-            <div className="hidden md:flex items-center space-x-8">
-              <div className="flex space-x-6">
+            <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
+              <div className="flex items-center space-x-5 lg:space-x-6">
                 {navLinks.map((link) => (
                   <Link
                     key={link.name}
                     href={link.href}
-                    className="font-medium text-[#1A1A1A] hover:text-[#FF7A18] transition-colors relative group py-1"
+                    className="font-medium whitespace-nowrap text-[#1A1A1A] hover:text-[#FF7A18] transition-colors relative group py-1"
                   >
                     {link.name}
                     <span className="absolute -bottom-0.5 left-0 h-0.5 bg-[#FF7A18] w-0 group-hover:w-full transition-all duration-200" />
@@ -65,22 +65,22 @@ export function AcademyNavbar() {
                 ))}
               </div>
 
-              <div className="flex items-center space-x-3 border-l pl-6 border-gray-200">
+              <div className="flex items-center space-x-3 border-l pl-5 border-gray-200 shrink-0">
                 <a
                   href="https://edwth-lms.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="border border-[#FF7A18] text-[#FF7A18] hover:bg-[#FF7A18]/10 px-4 py-2.5 rounded-full font-semibold transition-all inline-flex items-center gap-1.5 text-sm"
+                  className="border border-[#FF7A18] text-[#FF7A18] hover:bg-[#FF7A18]/10 px-4 py-2.5 rounded-full font-semibold whitespace-nowrap transition-all inline-flex items-center gap-1.5 text-sm"
                 >
                   <span>LMS Portal</span>
-                  <ArrowUpRight className="w-4 h-4" />
+                  <ArrowUpRight className="w-4 h-4 shrink-0" />
                 </a>
                 <Link
                   href="/academy#contact"
-                  className="bg-gradient-to-r from-[#FF7A18] to-[#FFB347] text-white px-5 py-2.5 rounded-full font-semibold hover:shadow-lg hover:shadow-[#FF7A18]/30 transition-all transform hover:-translate-y-0.5 inline-flex items-center gap-1.5 text-sm"
+                  className="bg-gradient-to-r from-[#FF7A18] to-[#FFB347] text-white px-5 py-2.5 rounded-full font-semibold whitespace-nowrap hover:shadow-lg hover:shadow-[#FF7A18]/30 transition-all transform hover:-translate-y-0.5 inline-flex items-center gap-1.5 text-sm"
                 >
                   <span>Enroll Now</span>
-                  <ArrowUpRight className="w-4 h-4" />
+                  <ArrowUpRight className="w-4 h-4 shrink-0" />
                 </Link>
               </div>
             </div>
