@@ -25,25 +25,6 @@ function ProjectVisualFrame({ project }: { project: Project }) {
 
       {/* Central Visual Presentation */}
       <div className="relative my-auto flex items-center justify-center w-full h-full">
-        {project.id === 'pr-gambit-platform' && (
-          <motion.div
-            initial={reduced ? false : { clipPath: 'inset(0% 100% 0% 0%)', scale: 1.04 }}
-            animate={{ clipPath: 'inset(0% 0% 0% 0%)', scale: 1 }}
-            transition={{ duration: 0.45, ease: EASE }}
-            className="flex flex-col items-center text-center p-4"
-          >
-            <div className="h-12 w-12 rounded-full border border-emerald-500/60 bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-3 font-display font-bold text-lg">
-              TG
-            </div>
-            <span className="font-display text-lg font-bold text-foreground">
-              Team Gambit Communications
-            </span>
-            <span className="font-mono text-xs text-zinc-400 mt-1">
-              EDGE-RENDERED CORPORATE PORTAL
-            </span>
-          </motion.div>
-        )}
-
         {project.id === 'telemetry-dashboard' && (
           <motion.div
             initial={reduced ? false : { clipPath: 'inset(0% 100% 0% 0%)', scale: 1.04 }}

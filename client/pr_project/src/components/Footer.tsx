@@ -40,11 +40,11 @@ export default function Footer() {
               className="flex items-center gap-3"
               aria-label={`${brand.name} home`}
             >
-              <span className="glass-metal flex h-11 w-11 items-center justify-center">
-                <span className="font-display text-xs font-bold text-metal">
-                  {brand.mark}
-                </span>
-              </span>
+              <img
+                src="/pr-logo.png"
+                alt="PR Team Logo"
+                className="h-11 w-auto rounded-lg object-contain"
+              />
               <span className="flex flex-col gap-1">
                 <span className="font-display text-sm font-medium tracking-wide text-primary">
                   {brand.name}

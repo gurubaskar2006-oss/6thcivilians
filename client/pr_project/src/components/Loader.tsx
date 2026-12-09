@@ -73,11 +73,13 @@ export default function Loader() {
             transition={{ duration: 0.8, ease: EASE }}
             className="relative z-10 flex flex-col items-center gap-5"
           >
-            <div className="glass-metal relative flex h-20 w-20 items-center justify-center">
+            <div className="glass-metal relative flex h-24 w-36 items-center justify-center overflow-hidden p-1.5">
               <span className="shimmer-sweep" aria-hidden />
-              <span className="relative z-10 font-display text-2xl font-bold tracking-tight text-metal">
-                {brand.mark}
-              </span>
+              <img
+                src="/pr-logo.png"
+                alt="PR Team Logo"
+                className="relative z-10 h-full w-full rounded-[14px] object-contain"
+              />
             </div>
             <div className="flex flex-col items-center gap-2">
               <span className="font-display text-sm font-medium tracking-[0.18em] text-primary">

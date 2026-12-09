@@ -103,23 +103,6 @@ export function Navbar() {
               <ArrowRight className="h-3 w-3 text-[#525C58] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:text-[#FF7A18]" />
             </a>
 
-            {/* TEAM GAMBIT BUTTON */}
-            <a
-              href="https://pr.6thcivilians.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group relative inline-flex items-center gap-1.5 rounded-full border border-[rgba(17,21,20,0.1)] bg-white/80 px-3.5 py-1.5 text-xs font-bold tracking-wide text-[#073B32] transition-all duration-300 ease-out hover:border-[#0B5D4F] hover:bg-white hover:shadow-sm"
-            >
-              <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#35D07F] opacity-75 group-hover:opacity-100" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-[#0B5D4F] group-hover:bg-[#35D07F]" />
-              </span>
-              <span className="transition-transform duration-200 group-hover:translate-x-0.5">
-                TEAM GAMBIT
-              </span>
-              <ArrowRight className="h-3 w-3 text-[#525C58] transition-transform duration-300 group-hover:translate-x-1 group-hover:text-[#073B32]" />
-            </a>
-
             {/* PRIMARY CTA: LET'S BUILD */}
             <a
               href="#contact"
@@ -215,21 +198,6 @@ export function Navbar() {
                 <div className="flex items-center gap-2.5">
                   <span className="h-2 w-2 rounded-full bg-[#FF7A18]" />
                   <span>EDWTH ACADEMY</span>
-                </div>
-                <ArrowRight className="h-4 w-4 text-[#073B32]" />
-              </a>
-
-              {/* TEAM GAMBIT */}
-              <a
-                href="https://pr.6thcivilians.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setOpen(false)}
-                className="flex items-center justify-between rounded-xl border border-[rgba(17,21,20,0.1)] bg-white p-3.5 text-xs font-bold tracking-wide text-[#073B32] transition-colors hover:bg-[#E9EBE7]"
-              >
-                <div className="flex items-center gap-2.5">
-                  <span className="h-2 w-2 rounded-full bg-[#0B5D4F]" />
-                  <span>TEAM GAMBIT</span>
                 </div>
                 <ArrowRight className="h-4 w-4 text-[#073B32]" />
               </a>

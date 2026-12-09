@@ -102,9 +102,21 @@ export default function GroupPhotoCard() {
             </div>
           ))}
           <div className="flex flex-col items-center gap-3">
-            <span className="glass-metal flex h-28 w-28 items-center justify-center overflow-hidden md:h-36 md:w-36">
+            <span className="glass-metal relative flex h-28 w-28 items-center justify-center overflow-hidden md:h-36 md:w-36">
               {featured.image ? (
-                <img src={featured.image} alt={featured.name} className="h-full w-full object-cover" />
+                <>
+                  <img
+                    src={featured.image}
+                    alt={featured.name}
+                    className="h-full w-full object-cover blur-md scale-110 brightness-75 select-none"
+                  />
+                  <span
+                    aria-hidden
+                    className="absolute inset-0 flex items-center justify-center bg-black/30 font-display text-4xl font-bold text-white/90 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)] md:text-5xl"
+                  >
+                    ?
+                  </span>
+                </>
               ) : (
                 <span className="font-display text-lg font-bold text-metal">
                   {featured.initials}

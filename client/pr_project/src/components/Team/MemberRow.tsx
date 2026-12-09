@@ -41,12 +41,29 @@ export default function MemberRow({
       <div className="flex min-w-0 flex-1 items-center gap-5 transition-transform duration-200 group-hover:translate-x-1">
         <span
           className={cn(
-            "avatar-disc flex shrink-0 items-center justify-center rounded-full overflow-hidden",
+            "avatar-disc relative flex shrink-0 items-center justify-center rounded-full overflow-hidden",
             featured ? "avatar-disc-featured h-14 w-14 md:h-16 md:w-16" : "h-12 w-12",
           )}
         >
           {member.image ? (
-            <img src={member.image} alt={member.name} className="h-full w-full object-cover" />
+            <>
+              <img
+                src={member.image}
+                alt={member.name}
+                className={cn(
+                  "h-full w-full object-cover",
+                  featured && "blur-sm scale-110 brightness-75 select-none",
+                )}
+              />
+              {featured && (
+                <span
+                  aria-hidden
+                  className="absolute inset-0 flex items-center justify-center bg-black/30 font-display text-xl font-bold text-white/90 drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)] md:text-2xl"
+                >
+                  ?
+                </span>
+              )}
+            </>
           ) : (
             <span className="font-display text-sm font-bold text-metal md:text-base">
               {member.initials}

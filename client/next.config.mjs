@@ -18,16 +18,6 @@ const nextConfig = {
     const academyUrl = process.env.NEXT_PUBLIC_ACADEMY_URL || 'https://edwthacademy.6thcivilians.com'
     const isProd = process.env.NODE_ENV === 'production'
     return [
-      {
-        source: '/pr-team',
-        destination: 'https://pr.6thcivilians.com',
-        permanent: false,
-      },
-      {
-        source: '/pr-team/:path*',
-        destination: 'https://pr.6thcivilians.com/:path*',
-        permanent: false,
-      },
       ...(isProd
         ? [
             {

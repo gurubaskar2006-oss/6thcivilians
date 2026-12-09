@@ -23,7 +23,7 @@ export function Hero() {
     { num: '01', title: 'Digital Products', desc: 'Platforms & Web Ecosystems' },
     { num: '02', title: 'AI & Systems', desc: 'Applied Intelligence & Automation' },
     { num: '03', title: 'Education Division', desc: 'EDWTH Academy & Talent Immersion' },
-    { num: '04', title: 'Communications', desc: 'Team Gambit & Strategic Growth' },
+    { num: '04', title: 'Cloud Systems', desc: 'Resilient Infrastructure & DevOps' },
   ]
 
   return (
@@ -113,9 +113,6 @@ export function Hero() {
               <span className="font-semibold text-[#111514]">DIVISIONS:</span>
               <span className="rounded-full bg-white px-3 py-1 border border-[rgba(17,21,20,0.08)] font-mono text-[11px] text-[#073B32]">
                 EDWTH Academy
-              </span>
-              <span className="rounded-full bg-white px-3 py-1 border border-[rgba(17,21,20,0.08)] font-mono text-[11px] text-[#0B5D4F]">
-                Team Gambit
               </span>
               <span className="rounded-full bg-white px-3 py-1 border border-[rgba(17,21,20,0.08)] font-mono text-[11px] text-[#525C58]">
                 Enterprise Engineering

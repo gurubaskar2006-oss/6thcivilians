@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ArrowRight, ArrowUpRight, Globe, BrainCircuit, GraduationCap, Megaphone, Server, CheckCircle2 } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Globe, BrainCircuit, GraduationCap, Server, CheckCircle2 } from 'lucide-react'
 import { EASE, useIsReducedMotion } from '@/components/motion'
 import { brand } from '@/data/content'
 
@@ -64,22 +64,8 @@ export function CapabilitiesGrid() {
       ctaHref: brand.academy.url,
     },
     {
-      id: 'digital-growth',
-      number: '04',
-      title: 'Public Relations & Outreach',
-      subtitle: 'Strategic communications by Team Gambit',
-      description:
-        'External communications, partnership outreach, brand storytelling, and media relations managed by Team Gambit.',
-      accentColor: '#FF795B',
-      lightBg: 'rgba(255, 121, 91, 0.08)',
-      icon: Megaphone,
-      subItems: ['Strategic PR', 'Brand Positioning', 'Institutional Relations', 'Community Outreach'],
-      ctaLabel: 'Meet Team Gambit',
-      ctaHref: 'https://pr.6thcivilians.com',
-    },
-    {
       id: 'technology-services',
-      number: '05',
+      number: '04',
       title: 'Cloud & Infrastructure',
       subtitle: 'Custom backend & cloud deployment',
       description:
@@ -113,7 +99,7 @@ export function CapabilitiesGrid() {
 
           <div className="lg:col-span-4">
             <p className="text-sm sm:text-base leading-relaxed text-[#525C58]">
-              From custom software and practical AI to talent training and strategic outreach, we provide the technical expertise your business needs.
+              From custom software and practical AI to talent training and cloud engineering, we provide the technical expertise your business needs.
             </p>
           </div>
         </div>
@@ -122,8 +108,7 @@ export function CapabilitiesGrid() {
         <div className="mt-12 sm:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {modules.map((m, idx) => {
             const Icon = m.icon
-            const isWide = idx === 0 || idx === 1 // First two modules take 6 cols each
-            const colSpan = isWide ? 'lg:col-span-6' : 'lg:col-span-4'
+            const colSpan = 'lg:col-span-6'
 
             return (
               <motion.div

@@ -52,14 +52,6 @@ export const brand = {
     description:
       'EDWTH Academy is our dedicated education division, providing practical, project-based training to prepare developers for industry engineering.',
   },
-  gambit: {
-    name: 'Team Gambit',
-    division: 'Strategic Outreach',
-    url: process.env.NEXT_PUBLIC_GAMBIT_URL || 'https://pr.6thcivilians.com',
-    tagline: 'Strategic Communications & External Outreach',
-    description:
-      'Team Gambit manages public relations, brand storytelling, and strategic partnerships across our ecosystem.',
-  },
   social: {
     linkedin: 'https://www.linkedin.com/in/sixth-civilians-3a2768432/',
     instagram: 'https://www.instagram.com/_6th_civilians_?utm_source=qr&igsh=MWluMjhzMnA1MzN6cA=',
@@ -504,20 +496,6 @@ export const founders: Founder[] = [
     bio: 'Maintains rigorous testing standards, automation pipelines, and delivery quality across all releases.',
     photo: '/images/sarvesh.jpeg',
     linkedin: 'https://www.linkedin.com/in/sarveshwar-s-839895318?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
-  },
-  {
-    name: 'Hemanth Sachin',
-    title: 'Team Gambit Lead',
-    role: 'Public Relations',
-    bio: 'Crafts the voice and strategic communications that connect the corporate story to audiences and institutional partners.',
-    photo: '/images/sachin.jpeg',
-  },
-  {
-    name: 'Santhosh',
-    title: 'Team Gambit Lead',
-    role: 'Public Relations',
-    bio: 'Bridges trust between institutions and the ecosystem, establishing enduring strategic relationships.',
-    photo: '/images/santhosh.jpeg',
   },
 ]
 

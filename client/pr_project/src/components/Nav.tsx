@@ -49,7 +49,7 @@ export default function Nav() {
             <img 
               src="/pr-logo.png" 
               alt="PR Team Logo" 
-              className="h-10 w-auto object-contain" 
+              className="h-10 w-auto rounded-lg object-contain" 
             />
             <span className="hidden font-display text-sm font-medium tracking-wide text-primary sm:block">
               {brand.name}

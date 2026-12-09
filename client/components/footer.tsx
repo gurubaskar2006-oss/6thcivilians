@@ -109,11 +109,6 @@ export function Footer() {
               </li>
               <li>
                 <a href="#services" className="text-xs text-white/70 hover:text-[#35D07F] transition-colors">
-                  Strategic Communications & Outreach
-                </a>
-              </li>
-              <li>
-                <a href="#services" className="text-xs text-white/70 hover:text-[#35D07F] transition-colors">
                   Cloud & Infrastructure Engineering
                 </a>
               </li>
@@ -126,22 +121,6 @@ export function Footer() {
               DIVISIONS
             </h4>
             <ul className="mt-4 space-y-3.5">
-              <li>
-                <a
-                  href="https://pr.6thcivilians.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex flex-col text-xs transition-colors hover:text-white"
-                >
-                  <span className="inline-flex items-center gap-1 font-bold text-white group-hover:text-[#35D07F]">
-                    <span>Team Gambit</span>
-                    <ArrowRight className="h-3 w-3 text-white/60 group-hover:translate-x-0.5" />
-                  </span>
-                  <span className="text-[10px] text-white/60 mt-0.5 font-mono">
-                    Strategic Outreach
-                  </span>
-                </a>
-              </li>
               <li>
                 <a
                   href={brand.academy.url}

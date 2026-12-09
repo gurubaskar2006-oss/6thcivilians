@@ -78,7 +78,7 @@ export function TeamDirectory() {
 
           <div className="lg:col-span-4">
             <p className="text-sm sm:text-base leading-relaxed text-[#525C58]">
-              Meet our core team spanning engineering, architecture, product strategy, quality assurance, and community outreach.
+              Meet our core team spanning engineering, architecture, product strategy, and quality assurance.
             </p>
           </div>
         </div>
@@ -98,43 +98,6 @@ export function TeamDirectory() {
             </motion.div>
           ))}
         </div>
-
-        {/* Dedicated "TEAM GAMBIT" Separate Destination Banner */}
-        <motion.div
-          initial={reduced ? false : { opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5, ease: EASE }}
-          className="mt-14 sm:mt-20 rounded-3xl border border-[rgba(17,21,20,0.08)] bg-gradient-to-r from-[#073B32] via-[#0B5D4F] to-[#073B32] p-8 sm:p-12 text-white shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-8 relative overflow-hidden"
-        >
-          {/* Ambient decorative glow */}
-          <div className="absolute top-0 right-0 w-80 h-80 rounded-full bg-[#35D07F]/20 blur-3xl pointer-events-none" />
-
-          <div className="max-w-2xl relative z-10">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-mono font-semibold text-[#35D07F] mb-4">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#35D07F] animate-pulse" />
-              <span>PUBLIC RELATIONS & OUTREACH</span>
-            </div>
-            <h3 className="font-display text-2xl sm:text-4xl font-bold text-white leading-tight">
-              Team Gambit
-            </h3>
-            <p className="mt-3 text-sm sm:text-base text-white/80 leading-relaxed">
-              Managing external relations, institutional partnerships, and communications across the ecosystem. Explore Team Gambit&apos;s initiatives on their dedicated portal.
-            </p>
-          </div>
-
-          <div className="relative z-10 shrink-0">
-            <a
-              href="https://pr.6thcivilians.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 rounded-full bg-white px-7 py-4 text-xs font-bold uppercase tracking-wider text-[#073B32] shadow-md transition-all duration-300 hover:bg-[#35D07F] hover:text-[#073B32] active:scale-[0.98] group"
-            >
-              <span>MEET TEAM GAMBIT</span>
-              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-            </a>
-          </div>
-        </motion.div>
       </div>
     </section>
   )
