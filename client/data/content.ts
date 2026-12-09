@@ -43,7 +43,7 @@ export const brand = {
   headline: 'Building technology for what comes next.',
   subheadline:
     '6th Civilians Corporation builds custom software, practical AI workflows, cloud infrastructure, and technical talent for modern businesses.',
-  email: 'sixthciviliansoffical@gmail.com',
+  email: 'sixthciviliansofficial@gmail.com',
   academy: {
     name: 'EDWTH Academy',
     division: 'Education Division',
