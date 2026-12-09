@@ -26,10 +26,10 @@ export function PhilosophyPillars() {
     },
     {
       num: '03',
-      title: 'Practical Education',
-      tagline: 'Learning by building.',
+      title: 'Scalable Architecture',
+      tagline: 'Built to grow.',
       description:
-        'Through EDWTH Academy, we bridge the gap between academic theory and industry engineering through immersive, project-based training.',
+        'We design resilient cloud and software architectures engineered to scale reliably from initial launch to enterprise demand.',
       color: '#35D07F',
     },
     {

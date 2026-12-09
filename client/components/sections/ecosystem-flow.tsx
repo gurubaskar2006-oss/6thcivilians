@@ -33,12 +33,12 @@ export function EcosystemFlow() {
       icon: Users,
     },
     {
-      id: 'education',
+      id: 'architecture',
       step: '02',
-      label: 'EDWTH ACADEMY',
-      title: 'Practical Immersion',
+      label: 'SYSTEM ARCHITECTURE',
+      title: 'Blueprint & Design',
       description:
-        'Hands-on training in production workflows, clean architecture, and modern full-stack development.',
+        'Designing resilient data models, clean API contracts, and cloud-native topologies built for scale.',
       accentColor: '#48DDEB',
       icon: GraduationCap,
     },
@@ -174,31 +174,6 @@ export function EcosystemFlow() {
               )
             })}
           </div>
-        </div>
-
-        {/* Narrative Banner inside Dark Section */}
-        <div className="mt-16 rounded-2xl border border-[rgba(255,255,255,0.08)] bg-white/[0.02] p-8 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="max-w-2xl">
-            <span className="font-mono text-xs text-[#35D07F] font-bold block mb-1">
-              EDUCATIONAL & CORPORATE ALIGNMENT
-            </span>
-            <h4 className="font-display text-xl font-bold text-white">
-              Cultivating talent that builds production systems, not toy projects.
-            </h4>
-            <p className="text-xs sm:text-sm text-[#8E929E] mt-2">
-              Through EDWTH Academy and direct enterprise engagements, students gain immersion in real customer architectures, code reviews, and cloud deployments.
-            </p>
-          </div>
-
-          <a
-            href={brand.academy.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-[#35D07F] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#073B32] transition-colors hover:bg-white shrink-0"
-          >
-            <span>EXPLORE EDWTH ACADEMY</span>
-            <ArrowRight className="h-4 w-4" />
-          </a>
         </div>
       </div>
     </section>

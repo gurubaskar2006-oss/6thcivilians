@@ -112,15 +112,6 @@ export default function RootLayout({
     logo: 'https://6thcivilians.com/icon.png',
     description:
       '6th Civilians Corporation is a technology corporation focused on enterprise software development, artificial intelligence systems, cloud architectures, and digital product engineering.',
-    department: [
-      {
-        '@type': 'EducationalOrganization',
-        name: 'EDWTH Academy',
-        url: 'https://academy.6thcivilians.com',
-        description:
-          'EDWTH Academy — Education Division of 6th Civilians Corporation, delivering technical training and talent development.',
-      },
-    ],
   }
 
   const websiteSchema = {

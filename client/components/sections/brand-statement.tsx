@@ -36,8 +36,8 @@ export function BrandStatement() {
     {
       icon: GraduationCap,
       num: '03',
-      title: 'Talent Development',
-      desc: 'Hands-on immersion through EDWTH Academy, mentoring the next generation of engineers.',
+      title: 'End-to-End Delivery',
+      desc: 'From initial architecture to production deployment, we ship reliable systems built for scale.',
     },
     {
       icon: ShieldCheck,

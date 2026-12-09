@@ -22,8 +22,8 @@ export function Footer() {
     <footer className="relative bg-[#073B32] text-[#F7F7F2] border-t border-[rgba(255,255,255,0.08)]">
       <div className="mx-auto max-w-7xl px-6 pb-12 pt-16 sm:pt-20">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-12 pb-16 border-b border-[rgba(255,255,255,0.1)]">
-          {/* Brand block (5 cols) */}
-          <div className="lg:col-span-5 flex flex-col justify-between">
+          {/* Brand block (6 cols) */}
+          <div className="lg:col-span-6 flex flex-col justify-between">
             <div>
               <Wordmark light />
 
@@ -31,7 +31,7 @@ export function Footer() {
                 <span className="block text-white font-bold text-sm mb-1">
                   {brand.tagline}
                 </span>
-                6th Civilians Corporation engineers custom software, applied AI workflows, cloud infrastructure, and technical talent programs.
+                6th Civilians Corporation engineers custom software, applied AI workflows, and resilient cloud infrastructure.
               </p>
             </div>
 
@@ -67,8 +67,8 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Directory Navigation (2 cols) */}
-          <div className="lg:col-span-2">
+          {/* Directory Navigation (3 cols) */}
+          <div className="lg:col-span-3">
             <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-white">
               DIRECTORY
             </h4>
@@ -104,37 +104,7 @@ export function Footer() {
               </li>
               <li>
                 <a href="#services" className="text-xs text-white/70 hover:text-[#35D07F] transition-colors">
-                  Education & Talent Immersion
-                </a>
-              </li>
-              <li>
-                <a href="#services" className="text-xs text-white/70 hover:text-[#35D07F] transition-colors">
                   Cloud & Infrastructure Engineering
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Divisions (2 cols) */}
-          <div className="lg:col-span-2">
-            <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-white">
-              DIVISIONS
-            </h4>
-            <ul className="mt-4 space-y-3.5">
-              <li>
-                <a
-                  href={brand.academy.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex flex-col text-xs transition-colors hover:text-white"
-                >
-                  <span className="inline-flex items-center gap-1 font-bold text-white group-hover:text-[#48DDEB]">
-                    <span>EDWTH Academy</span>
-                    <ArrowRight className="h-3 w-3 text-white/60 group-hover:translate-x-0.5" />
-                  </span>
-                  <span className="text-[10px] text-white/60 mt-0.5 font-mono">
-                    Education & Talent
-                  </span>
                 </a>
               </li>
             </ul>

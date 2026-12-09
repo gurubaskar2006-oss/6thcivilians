@@ -4,7 +4,6 @@ import { BrandStatement } from '@/components/sections/brand-statement'
 import { CapabilitiesGrid } from '@/components/sections/capabilities-grid'
 import { ProjectsShowcase } from '@/components/sections/projects-showcase'
 import { EcosystemFlow } from '@/components/sections/ecosystem-flow'
-import { AcademyEducation } from '@/components/sections/academy-education'
 import { SignatureTransition } from '@/components/sections/signature-transition'
 import { TeamDirectory } from '@/components/sections/team-directory'
 import { PhilosophyPillars } from '@/components/sections/philosophy-pillars'
@@ -21,7 +20,6 @@ export default function Home() {
         <CapabilitiesGrid />
         <ProjectsShowcase />
         <EcosystemFlow />
-        <AcademyEducation />
         <SignatureTransition />
         <TeamDirectory />
         <PhilosophyPillars />

@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ArrowRight, ArrowUpRight, Globe, BrainCircuit, GraduationCap, Server, CheckCircle2 } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Globe, BrainCircuit, Server, CheckCircle2 } from 'lucide-react'
 import { EASE, useIsReducedMotion } from '@/components/motion'
 import { brand } from '@/data/content'
 
@@ -50,22 +50,8 @@ export function CapabilitiesGrid() {
       subItems: ['Machine Learning', 'LLM & AI Workflows', 'Task Automation', 'Data Processing'],
     },
     {
-      id: 'education-talent',
-      number: '03',
-      title: 'Education & Talent',
-      subtitle: 'Hands-on training by EDWTH Academy',
-      description:
-        'Project-based training and developer mentorship bridging the gap between student learning and industry-standard engineering.',
-      accentColor: '#35D07F',
-      lightBg: 'rgba(53, 208, 127, 0.08)',
-      icon: GraduationCap,
-      subItems: ['Practical Bootcamps', 'Real Project Experience', 'Career Mentorship', 'Skill Verification'],
-      ctaLabel: 'Visit EDWTH Academy',
-      ctaHref: brand.academy.url,
-    },
-    {
       id: 'technology-services',
-      number: '04',
+      number: '03',
       title: 'Cloud & Infrastructure',
       subtitle: 'Custom backend & cloud deployment',
       description:
@@ -99,7 +85,7 @@ export function CapabilitiesGrid() {
 
           <div className="lg:col-span-4">
             <p className="text-sm sm:text-base leading-relaxed text-[#525C58]">
-              From custom software and practical AI to talent training and cloud engineering, we provide the technical expertise your business needs.
+              From custom software and practical AI to scalable cloud engineering, we provide the technical expertise your business needs.
             </p>
           </div>
         </div>
@@ -108,7 +94,7 @@ export function CapabilitiesGrid() {
         <div className="mt-12 sm:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {modules.map((m, idx) => {
             const Icon = m.icon
-            const colSpan = 'lg:col-span-6'
+            const colSpan = 'lg:col-span-4'
 
             return (
               <motion.div

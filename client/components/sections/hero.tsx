@@ -22,7 +22,7 @@ export function Hero() {
   const pillars = [
     { num: '01', title: 'Digital Products', desc: 'Platforms & Web Ecosystems' },
     { num: '02', title: 'AI & Systems', desc: 'Applied Intelligence & Automation' },
-    { num: '03', title: 'Education Division', desc: 'EDWTH Academy & Talent Immersion' },
+    { num: '03', title: 'Enterprise Architecture', desc: 'Scalable Systems & API Design' },
     { num: '04', title: 'Cloud Systems', desc: 'Resilient Infrastructure & DevOps' },
   ]
 
@@ -110,9 +110,12 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.55 }}
               className="mt-8 pt-6 border-t border-[rgba(17,21,20,0.08)] flex flex-wrap items-center gap-3 text-xs text-[#525C58]"
             >
-              <span className="font-semibold text-[#111514]">DIVISIONS:</span>
+              <span className="font-semibold text-[#111514]">FOCUS:</span>
               <span className="rounded-full bg-white px-3 py-1 border border-[rgba(17,21,20,0.08)] font-mono text-[11px] text-[#073B32]">
-                EDWTH Academy
+                Digital Products
+              </span>
+              <span className="rounded-full bg-white px-3 py-1 border border-[rgba(17,21,20,0.08)] font-mono text-[11px] text-[#0B5D4F]">
+                Applied AI
               </span>
               <span className="rounded-full bg-white px-3 py-1 border border-[rgba(17,21,20,0.08)] font-mono text-[11px] text-[#525C58]">
                 Enterprise Engineering
